@@ -6,14 +6,14 @@
 
 ## Регистрация пользователя:
 ### Пример запроса:
-`$ curl http://autohistory.megajo.beget.tech/api/v1/register \`
-`-H "Content-Type: application/json; charset=UTF-8" \`
-`-d ' {`
-`"name":"UserName",`
-`"email":"user@example.com",`
-`"password":"1234567890",`
-`"password_confirmation":"1234567890"`
-`}'`
+$ curl http://autohistory.megajo.beget.tech/api/v1/register \
+-H "Content-Type: application/json; charset=UTF-8" \
+-d ' {
+"name":"UserName",
+"email":"user@example.com",
+"password":"1234567890",
+"password_confirmation":"1234567890"
+}'
 
 ### Пример ответа:
 `{`
