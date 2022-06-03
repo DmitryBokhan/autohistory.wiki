@@ -52,9 +52,17 @@
 `}`
 
 ## Выход из системы (Logout)
-Для выхода из системы пользователя необходим выданный при регистрации или входе в систему.
+Для выхода из системы пользователя необходим токен выданный при регистрации или входе в систему.
 
 ### Пример запроса
+`$ curl http://autohistory.megajo.beget.tech/api/v1/logout \`
+`-H "Content-Type: application/json; charset=UTF-8" \`
+`-H "Authorization:Bearer 18|v4mFUZP70bSNj8jHGyEHgR9LTZUB4bN6hRzHeVo7" \`
+
+### Пример ответа
+`{`
+    `"message": "Вы покинули систему"`
+`}`
 
 
 
